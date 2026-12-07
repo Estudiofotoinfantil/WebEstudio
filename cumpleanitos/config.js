@@ -10,12 +10,20 @@ window.CUMPLEANITOS = {
   "reservasURL": "https://script.google.com/macros/s/AKfycbxlWQSw4Bj2PYrJlnUVC4QdpcYAVV0vIu-ZqenCTMEOgbolkSfKY_Gr1h140VeMAc3YXw/exec",
   "sena": 0.2,
   "vigenciaDias": 7,
-  "listaActual": "2026-10",
+  "listaActual": "2026-12",
   "listas": {
     "2026-10": {
       "esencial": 65000,
       "recuerdo": 89000,
       "historia": 119000,
+      "cuadro": 39000,
+      "carpeta": 18000,
+      "calendario": 22000
+    },
+    "2026-12": {
+      "esencial": 76000,
+      "recuerdo": 99000,
+      "historia": 132000,
       "cuadro": 39000,
       "carpeta": 18000,
       "calendario": 22000
